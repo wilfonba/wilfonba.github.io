@@ -1,4 +1,5 @@
 _site
+node_modules
 
 # CV Stuff
 cv/cv-blx.bib
