@@ -9,6 +9,20 @@ img {
     margin-bottom:7px;
 }
 
+/* Strava sprite: normal state on top, hover state below, scaled from 48px to 40px */
+.strava-badge {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+  margin-bottom: 4px;
+  vertical-align: bottom;
+  background: url("https://badges.strava.com/echelon-sprite-48.png") no-repeat 0 0 / 40px auto;
+}
+
+.strava-badge:hover {
+  background-position: 0 -52.5px;
+}
+
 .navbar {
   margin-bottom: 20px;
   border-bottom: 4px solid var(--secondary);
